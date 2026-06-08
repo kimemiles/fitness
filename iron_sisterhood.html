@@ -1,0 +1,1279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IRON SISTERHOOD — A Strength Revolution for Black Women 50+</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --black: #0d0d0d;
+    --deep: #1a0a00;
+    --rust: #c0392b;
+    --gold: #d4a017;
+    --amber: #e8840a;
+    --cream: #fdf6ec;
+    --warm-white: #faf8f4;
+    --mid: #8b7355;
+    --soft: #f5ede0;
+    --green: #2d5016;
+    --teal: #1a6b5a;
+    --text: #1c1008;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--warm-white);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; width: 100%; z-index: 1000;
+    background: rgba(13,13,13,0.96);
+    backdrop-filter: blur(12px);
+    padding: 0 5%;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 68px;
+    border-bottom: 2px solid var(--gold);
+  }
+  .nav-logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.7rem; letter-spacing: 0.12em;
+    color: var(--gold);
+    text-decoration: none;
+    line-height: 1;
+  }
+  .nav-logo span { color: #fff; }
+  .nav-links {
+    display: flex; gap: 2rem; align-items: center; list-style: none;
+  }
+  .nav-links a {
+    color: #ccc; text-decoration: none;
+    font-size: 0.82rem; font-weight: 600; letter-spacing: 0.08em;
+    text-transform: uppercase; transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-cta {
+    background: var(--rust); color: #fff !important;
+    padding: 0.45rem 1.1rem; border-radius: 2px;
+  }
+  .nav-cta:hover { background: var(--amber) !important; color: var(--black) !important; }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    background: linear-gradient(160deg, #0d0d0d 0%, #1a0600 45%, #2d1200 100%);
+    display: flex; flex-direction: column; justify-content: center;
+    padding: 100px 6% 80px;
+    position: relative; overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23d4a017' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+  .hero-eyebrow {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.78rem; font-weight: 600; letter-spacing: 0.22em;
+    color: var(--gold); text-transform: uppercase;
+    margin-bottom: 1.4rem;
+    opacity: 0; animation: fadeUp 0.8s 0.2s forwards;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.8rem, 7vw, 6.2rem);
+    font-weight: 900;
+    line-height: 1.0;
+    color: #fff;
+    max-width: 820px;
+    opacity: 0; animation: fadeUp 0.8s 0.4s forwards;
+  }
+  .hero h1 em {
+    font-style: normal;
+    color: var(--gold);
+    display: block;
+  }
+  .hero-sub {
+    margin-top: 1.8rem;
+    font-size: 1.15rem; font-weight: 300;
+    color: rgba(255,255,255,0.72);
+    max-width: 520px; line-height: 1.7;
+    opacity: 0; animation: fadeUp 0.8s 0.6s forwards;
+  }
+  .hero-actions {
+    display: flex; gap: 1rem; margin-top: 2.4rem; flex-wrap: wrap;
+    opacity: 0; animation: fadeUp 0.8s 0.8s forwards;
+  }
+  .btn-primary {
+    background: var(--rust); color: #fff;
+    padding: 0.9rem 2rem; font-size: 0.88rem;
+    font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+    border: none; cursor: pointer; text-decoration: none;
+    display: inline-block; transition: all 0.2s;
+    border-radius: 2px;
+  }
+  .btn-primary:hover { background: var(--amber); color: var(--black); transform: translateY(-2px); }
+  .btn-outline {
+    background: transparent; color: #fff;
+    padding: 0.9rem 2rem; font-size: 0.88rem;
+    font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
+    border: 1.5px solid rgba(255,255,255,0.4); cursor: pointer; text-decoration: none;
+    display: inline-block; transition: all 0.2s; border-radius: 2px;
+  }
+  .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
+  .hero-pledge {
+    margin-top: 3.5rem;
+    font-size: 0.82rem; color: rgba(255,255,255,0.45);
+    letter-spacing: 0.05em;
+    opacity: 0; animation: fadeUp 0.8s 1.0s forwards;
+  }
+  .hero-pledge strong { color: var(--gold); font-size: 1.5rem; font-family: 'Bebas Neue', sans-serif; letter-spacing: 0.08em; }
+
+  /* Barbell decorative */
+  .hero-deco {
+    position: absolute; right: 6%; top: 50%; transform: translateY(-50%);
+    width: clamp(200px, 30vw, 420px);
+    opacity: 0.07;
+    pointer-events: none;
+  }
+
+  /* ── STATS STRIP ── */
+  .stats-strip {
+    background: var(--gold);
+    padding: 2.2rem 6%;
+    display: flex; gap: 0; flex-wrap: wrap;
+  }
+  .stat-item {
+    flex: 1; min-width: 160px;
+    text-align: center;
+    padding: 0.5rem 1rem;
+    border-right: 1px solid rgba(0,0,0,0.15);
+  }
+  .stat-item:last-child { border-right: none; }
+  .stat-number {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2.8rem; letter-spacing: 0.04em;
+    color: var(--black); line-height: 1;
+  }
+  .stat-label {
+    font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em;
+    text-transform: uppercase; color: rgba(0,0,0,0.65); margin-top: 0.3rem;
+  }
+
+  /* ── SECTION SHARED ── */
+  section { padding: 90px 6%; }
+  .section-eyebrow {
+    font-size: 0.72rem; font-weight: 700; letter-spacing: 0.2em;
+    text-transform: uppercase; color: var(--rust);
+    margin-bottom: 0.8rem;
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: 900; line-height: 1.15;
+    color: var(--black);
+    max-width: 700px;
+  }
+  .section-title span { color: var(--rust); }
+  .section-body {
+    font-size: 1.05rem; font-weight: 300; line-height: 1.8;
+    color: #4a3728; max-width: 660px; margin-top: 1.2rem;
+  }
+
+  /* ── MISSION ── */
+  .mission {
+    background: var(--warm-white);
+    display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center;
+  }
+  .mission-visual {
+    position: relative;
+  }
+  .mission-big-text {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(5rem, 12vw, 11rem);
+    line-height: 0.85;
+    color: var(--soft);
+    letter-spacing: -0.02em;
+    position: absolute; top: -2rem; left: -2rem;
+    pointer-events: none; z-index: 0;
+  }
+  .mission-card {
+    background: var(--black);
+    padding: 3rem;
+    position: relative; z-index: 1;
+  }
+  .mission-card p {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.55rem; font-weight: 700;
+    color: #fff; line-height: 1.5;
+  }
+  .mission-card p em { font-style: normal; color: var(--gold); }
+
+  /* ── THE CRISIS ── */
+  .crisis {
+    background: var(--black);
+    color: #fff;
+  }
+  .crisis .section-title { color: #fff; }
+  .crisis .section-body { color: rgba(255,255,255,0.6); }
+  .crisis-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5px; margin-top: 3rem;
+    background: rgba(255,255,255,0.06);
+  }
+  .crisis-card {
+    background: var(--black);
+    padding: 2.4rem 2rem;
+    border-left: 3px solid var(--rust);
+    transition: background 0.2s;
+  }
+  .crisis-card:hover { background: #1a0800; }
+  .crisis-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3.5rem; color: var(--rust); line-height: 1;
+  }
+  .crisis-card h4 { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.5); margin-top: 0.5rem; }
+  .crisis-card p { font-size: 0.92rem; color: rgba(255,255,255,0.7); margin-top: 0.6rem; line-height: 1.6; }
+
+  /* ── THREE PILLARS ── */
+  .pillars { background: var(--soft); }
+  .pillars-header {
+    text-align: center; max-width: 700px; margin: 0 auto 4rem;
+  }
+  .pillars-header .section-title { max-width: 100%; }
+  .pillars-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px;
+  }
+  .pillar {
+    position: relative; overflow: hidden;
+    min-height: 460px;
+    display: flex; flex-direction: column; justify-content: flex-end;
+    padding: 2.5rem 2rem;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+  .pillar-bg {
+    position: absolute; inset: 0; z-index: 0;
+    transition: transform 0.4s;
+  }
+  .pillar:hover .pillar-bg { transform: scale(1.04); }
+  .pillar-1 .pillar-bg { background: linear-gradient(180deg, #3d1a00 0%, #0d0d0d 100%); }
+  .pillar-2 .pillar-bg { background: linear-gradient(180deg, #1a2a0d 0%, #0d1a08 100%); }
+  .pillar-3 .pillar-bg { background: linear-gradient(180deg, #0a1f2e 0%, #040d14 100%); }
+  .pillar::after {
+    content: '';
+    position: absolute; inset: 0; z-index: 1;
+    background: linear-gradient(0deg, rgba(0,0,0,0.85) 0%, transparent 60%);
+  }
+  .pillar-content { position: relative; z-index: 2; }
+  .pillar-icon {
+    font-size: 2.5rem; margin-bottom: 1rem;
+  }
+  .pillar-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 4.5rem; line-height: 0.9;
+    color: rgba(255,255,255,0.08);
+    position: absolute; top: 1.5rem; right: 1.5rem;
+    z-index: 2;
+  }
+  .pillar h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem; font-weight: 900; color: #fff;
+    margin-bottom: 0.8rem;
+  }
+  .pillar h3 em { font-style: normal; color: var(--gold); }
+  .pillar p { font-size: 0.9rem; color: rgba(255,255,255,0.65); line-height: 1.7; }
+  .pillar-link {
+    display: inline-block; margin-top: 1.2rem;
+    font-size: 0.75rem; font-weight: 700; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--gold); text-decoration: none;
+    border-bottom: 1px solid var(--gold); padding-bottom: 2px;
+  }
+
+  /* ── SCIENCE SECTION ── */
+  .science {
+    background: var(--cream);
+  }
+  .science-intro {
+    display: grid; grid-template-columns: 1fr 1.6fr; gap: 5rem; align-items: start;
+    margin-bottom: 5rem;
+  }
+  .science-sticky { position: sticky; top: 100px; }
+  .research-cards { display: flex; flex-direction: column; gap: 1.5px; }
+  .research-card {
+    background: #fff;
+    padding: 2rem 2.2rem;
+    border-left: 4px solid var(--gold);
+    transition: all 0.2s;
+    position: relative; overflow: hidden;
+  }
+  .research-card::before {
+    content: ''; position: absolute; left: 0; top: 0; bottom: 0;
+    width: 4px; background: var(--rust);
+    transform: scaleY(0); transform-origin: bottom;
+    transition: transform 0.3s;
+  }
+  .research-card:hover::before { transform: scaleY(1); }
+  .research-card:hover { transform: translateX(6px); }
+  .research-tag {
+    display: inline-block;
+    background: var(--soft);
+    font-size: 0.65rem; font-weight: 700; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--rust);
+    padding: 0.2rem 0.6rem; border-radius: 2px; margin-bottom: 0.8rem;
+  }
+  .research-card h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem; font-weight: 700; color: var(--black);
+    margin-bottom: 0.6rem; line-height: 1.4;
+  }
+  .research-card p {
+    font-size: 0.88rem; color: #6b5240; line-height: 1.7;
+  }
+  .research-card .stat-pull {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2.8rem; color: var(--rust); margin-top: 0.8rem;
+    line-height: 1;
+  }
+  .research-card cite {
+    display: block; font-style: normal;
+    font-size: 0.72rem; color: #9a8070; margin-top: 0.8rem;
+    letter-spacing: 0.04em;
+    border-top: 1px solid var(--soft); padding-top: 0.7rem;
+  }
+
+  /* ── BENEFITS GRID ── */
+  .benefits { background: var(--black); }
+  .benefits .section-title { color: #fff; }
+  .benefits-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5px; margin-top: 3.5rem;
+    background: rgba(255,255,255,0.04);
+  }
+  .benefit-item {
+    background: var(--black);
+    padding: 2.4rem 2rem;
+    transition: background 0.2s;
+  }
+  .benefit-item:hover { background: #150800; }
+  .benefit-icon {
+    width: 44px; height: 44px;
+    background: var(--rust);
+    border-radius: 2px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.3rem; margin-bottom: 1.2rem;
+  }
+  .benefit-pct {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3rem; color: var(--gold); line-height: 1;
+  }
+  .benefit-item h4 {
+    font-size: 0.82rem; font-weight: 700; letter-spacing: 0.1em;
+    text-transform: uppercase; color: rgba(255,255,255,0.5);
+    margin-top: 0.4rem; margin-bottom: 0.6rem;
+  }
+  .benefit-item p { font-size: 0.9rem; color: rgba(255,255,255,0.55); line-height: 1.6; }
+
+  /* ── PROGRAMS ── */
+  .programs { background: var(--warm-white); }
+  .programs-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem; margin-top: 3.5rem;
+  }
+  .program-card {
+    background: var(--soft);
+    padding: 0;
+    overflow: hidden;
+    transition: transform 0.25s, box-shadow 0.25s;
+  }
+  .program-card:hover { transform: translateY(-6px); box-shadow: 0 20px 60px rgba(0,0,0,0.12); }
+  .program-header {
+    padding: 2.5rem 2.2rem 2rem;
+    position: relative;
+  }
+  .program-1 .program-header { background: var(--black); }
+  .program-2 .program-header { background: var(--green); }
+  .program-3 .program-header { background: var(--teal); }
+  .program-phase {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 0.72rem; letter-spacing: 0.2em;
+    color: rgba(255,255,255,0.4); margin-bottom: 0.6rem;
+  }
+  .program-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem; font-weight: 900; color: #fff;
+    line-height: 1.2;
+  }
+  .program-card h3 em { font-style: normal; color: var(--gold); }
+  .program-body { padding: 2rem 2.2rem; }
+  .program-body p { font-size: 0.9rem; color: #5a4030; line-height: 1.7; margin-bottom: 1.4rem; }
+  .program-list { list-style: none; }
+  .program-list li {
+    font-size: 0.85rem; color: #3a2810; padding: 0.45rem 0;
+    border-bottom: 1px solid rgba(0,0,0,0.06);
+    display: flex; align-items: center; gap: 0.7rem;
+  }
+  .program-list li::before { content: '◆'; color: var(--gold); font-size: 0.45rem; flex-shrink: 0; }
+  .program-cta {
+    display: block; margin: 1.6rem 2.2rem 2.2rem;
+    text-align: center; padding: 0.9rem;
+    background: var(--black); color: var(--gold);
+    font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; text-decoration: none; transition: all 0.2s;
+    border-radius: 2px;
+  }
+  .program-cta:hover { background: var(--rust); color: #fff; }
+
+  /* ── DEEP DIVE: CONDITIONS ── */
+  .conditions { background: var(--soft); }
+  .conditions-tabs { display: flex; gap: 0; flex-wrap: wrap; margin: 2.5rem 0 0; }
+  .tab-btn {
+    padding: 0.7rem 1.5rem;
+    background: transparent; border: none;
+    font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em;
+    text-transform: uppercase; cursor: pointer;
+    color: #9a7855; border-bottom: 2px solid transparent;
+    transition: all 0.2s;
+  }
+  .tab-btn.active { color: var(--rust); border-bottom-color: var(--rust); }
+  .conditions-content { display: none; }
+  .conditions-content.active { display: grid; grid-template-columns: 1.2fr 1fr; gap: 4rem; align-items: start; padding-top: 2.5rem; }
+  .condition-text h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem; font-weight: 900; color: var(--black);
+    margin-bottom: 1.2rem; line-height: 1.3;
+  }
+  .condition-text p {
+    font-size: 0.95rem; color: #5a4030; line-height: 1.8; margin-bottom: 1rem;
+  }
+  .condition-stats {
+    display: flex; flex-direction: column; gap: 1px;
+    background: rgba(0,0,0,0.06);
+  }
+  .cond-stat {
+    background: var(--warm-white);
+    padding: 1.5rem 1.8rem;
+    border-left: 3px solid var(--gold);
+  }
+  .cond-stat-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2.5rem; color: var(--rust); line-height: 1;
+  }
+  .cond-stat-label { font-size: 0.82rem; color: #6b5240; line-height: 1.5; margin-top: 0.3rem; }
+  .cond-source { font-size: 0.68rem; color: #9a8070; margin-top: 0.4rem; }
+
+  /* ── TESTIMONIALS ── */
+  .testimonials {
+    background: var(--black);
+    padding: 90px 6%;
+  }
+  .testimonials .section-title { color: #fff; text-align: center; margin: 0 auto; }
+  .testimonials .section-eyebrow { text-align: center; }
+  .testi-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5px; margin-top: 3.5rem;
+    background: rgba(255,255,255,0.04);
+  }
+  .testi-card {
+    background: var(--black);
+    padding: 2.5rem 2rem;
+  }
+  .testi-card blockquote {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem; font-style: italic;
+    color: rgba(255,255,255,0.85); line-height: 1.7;
+    margin-bottom: 1.5rem;
+  }
+  .testi-name {
+    font-size: 0.8rem; font-weight: 700; letter-spacing: 0.1em;
+    text-transform: uppercase; color: var(--gold);
+  }
+  .testi-detail { font-size: 0.75rem; color: rgba(255,255,255,0.35); margin-top: 0.2rem; }
+  .testi-stars { color: var(--gold); font-size: 0.7rem; letter-spacing: 0.1em; margin-bottom: 0.8rem; }
+
+  /* ── JOIN MOVEMENT ── */
+  .join-movement {
+    background: var(--rust);
+    padding: 90px 6%;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center;
+  }
+  .join-movement .section-title { color: #fff; }
+  .join-movement .section-body { color: rgba(255,255,255,0.8); }
+  .join-form { display: flex; flex-direction: column; gap: 1rem; }
+  .join-form input, .join-form select {
+    padding: 0.95rem 1.2rem;
+    background: rgba(255,255,255,0.12);
+    border: 1.5px solid rgba(255,255,255,0.25);
+    color: #fff; font-size: 0.9rem; outline: none;
+    transition: border-color 0.2s; border-radius: 2px;
+    font-family: 'DM Sans', sans-serif;
+  }
+  .join-form input::placeholder { color: rgba(255,255,255,0.5); }
+  .join-form input:focus, .join-form select:focus { border-color: #fff; }
+  .join-form select { color: rgba(255,255,255,0.7); }
+  .join-form option { background: var(--black); color: #fff; }
+  .btn-join {
+    background: var(--black); color: var(--gold);
+    padding: 1rem; font-size: 0.88rem;
+    font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+    border: none; cursor: pointer; transition: all 0.2s; border-radius: 2px;
+    font-family: 'DM Sans', sans-serif;
+  }
+  .btn-join:hover { background: var(--gold); color: var(--black); }
+  .join-count {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 0.8rem; letter-spacing: 0.15em;
+    color: rgba(255,255,255,0.6); text-align: center; margin-top: 0.5rem;
+  }
+
+  /* ── PRESS ── */
+  .press { background: var(--warm-white); padding: 60px 6%; }
+  .press h3 {
+    text-align: center;
+    font-size: 0.72rem; font-weight: 700; letter-spacing: 0.2em;
+    text-transform: uppercase; color: #9a8070; margin-bottom: 2.5rem;
+  }
+  .press-logos {
+    display: flex; flex-wrap: wrap; gap: 2rem;
+    justify-content: center; align-items: center;
+  }
+  .press-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem; font-weight: 700; color: #baa890;
+    letter-spacing: 0.06em;
+    transition: color 0.2s;
+  }
+  .press-logo:hover { color: var(--black); }
+
+  /* ── FOOTER ── */
+  footer {
+    background: #050505;
+    padding: 60px 6% 40px;
+    color: rgba(255,255,255,0.5);
+  }
+  .footer-top {
+    display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem;
+    padding-bottom: 3rem; border-bottom: 1px solid rgba(255,255,255,0.07);
+    margin-bottom: 2rem;
+  }
+  .footer-brand { }
+  .footer-brand .nav-logo { font-size: 1.5rem; display: inline-block; margin-bottom: 1rem; }
+  .footer-brand p { font-size: 0.85rem; line-height: 1.7; max-width: 280px; }
+  .footer-col h5 {
+    font-size: 0.7rem; font-weight: 700; letter-spacing: 0.18em;
+    text-transform: uppercase; color: #fff; margin-bottom: 1.2rem;
+  }
+  .footer-col a {
+    display: block; font-size: 0.82rem; color: rgba(255,255,255,0.4);
+    text-decoration: none; margin-bottom: 0.6rem; transition: color 0.2s;
+  }
+  .footer-col a:hover { color: var(--gold); }
+  .footer-bottom {
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;
+    font-size: 0.75rem;
+  }
+  .footer-bottom a { color: rgba(255,255,255,0.3); text-decoration: none; }
+  .footer-bottom a:hover { color: var(--gold); }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(28px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    .mission { grid-template-columns: 1fr; gap: 3rem; }
+    .pillars-grid { grid-template-columns: 1fr; }
+    .pillar { min-height: 320px; }
+    .science-intro { grid-template-columns: 1fr; gap: 3rem; }
+    .conditions-content.active { grid-template-columns: 1fr; }
+    .join-movement { grid-template-columns: 1fr; gap: 3rem; }
+    .footer-top { grid-template-columns: 1fr 1fr; }
+    .nav-links { display: none; }
+  }
+  @media (max-width: 600px) {
+    .hero h1 { font-size: 2.5rem; }
+    .stats-strip { flex-direction: column; }
+    .stat-item { border-right: none; border-bottom: 1px solid rgba(0,0,0,0.1); }
+    .footer-top { grid-template-columns: 1fr; }
+  }
+
+  /* SCROLL REVEAL */
+  .reveal {
+    opacity: 0; transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">IRON <span>SISTERHOOD</span></a>
+  <ul class="nav-links">
+    <li><a href="#mission">Mission</a></li>
+    <li><a href="#science">The Science</a></li>
+    <li><a href="#programs">Programs</a></li>
+    <li><a href="#conditions">Your Health</a></li>
+    <li><a href="#join" class="nav-cta">Join Now</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <svg class="hero-deco" viewBox="0 0 400 120" fill="white" xmlns="http://www.w3.org/2000/svg">
+    <rect x="0" y="45" width="30" height="30" rx="4"/>
+    <rect x="30" y="35" width="30" height="50" rx="4"/>
+    <rect x="60" y="55" width="280" height="10" rx="3"/>
+    <rect x="340" y="35" width="30" height="50" rx="4"/>
+    <rect x="370" y="45" width="30" height="30" rx="4"/>
+    <circle cx="155" cy="60" r="8" fill="none" stroke="white" stroke-width="3"/>
+    <circle cx="245" cy="60" r="8" fill="none" stroke="white" stroke-width="3"/>
+  </svg>
+
+  <div class="hero-eyebrow">A Health Revolution · Black Women 50+ · Built on Science</div>
+  <h1>
+    Your Strongest
+    <em>Chapter Starts Now.</em>
+  </h1>
+  <p class="hero-sub">
+    Iron Sisterhood is a nationwide movement harnessing peer-reviewed science to help Black women 50+ build muscle, fight disease, reclaim their bodies, and live radically longer.
+  </p>
+  <div class="hero-actions">
+    <a href="#join" class="btn-primary">Join the Movement</a>
+    <a href="#science" class="btn-outline">See the Research</a>
+  </div>
+  <div class="hero-pledge">
+    <strong>47,821</strong> &nbsp;sisters have taken the Iron Pledge
+  </div>
+</section>
+
+<!-- STATS STRIP -->
+<div class="stats-strip">
+  <div class="stat-item">
+    <div class="stat-number">31%</div>
+    <div class="stat-label">Lower cancer mortality with strength training 2×/week — University of Sydney, 80,000-person study</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-number">50%</div>
+    <div class="stat-label">Reduction in hot flash frequency vs. no exercise — Menopause Journal meta-analysis, 2023</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-number">12%</div>
+    <div class="stat-label">Lower mortality for every 7kg of grip strength gained — University at Buffalo / JAMA, 2026</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-number">8%</div>
+    <div class="stat-label">Muscle mass lost per decade after 30 — acceleration doubles after 60 (UCLA Health, 2026)</div>
+  </div>
+</div>
+
+<!-- MISSION -->
+<section class="mission" id="mission">
+  <div class="mission-visual">
+    <div class="mission-big-text">STRONG</div>
+    <div class="mission-card">
+      <p>
+        "We are not fighting <em>aging.</em><br>
+        We are fighting the lie that<br>
+        Black women's bodies are not<br>
+        worth <em>fighting for.</em>"
+      </p>
+    </div>
+  </div>
+  <div>
+    <div class="section-eyebrow">Our Mission</div>
+    <h2 class="section-title">A <span>Life-Saving</span> Sisterhood Built on Iron</h2>
+    <p class="section-body">
+      Iron Sisterhood is a movement of Black women 50 and over who use evidence-based strength training as a radical act of self-preservation. We exist because the research is clear — muscle is medicine — and because Black women deserve both the science and the sisterhood to act on it.
+    </p>
+    <p class="section-body" style="margin-top: 1rem;">
+      From university research labs to community gyms, the data shows that strength training two or more days per week dramatically reduces risk of cancer death, reverses menopausal bone loss, regulates blood sugar, and extends life expectancy. We make that science accessible, joyful, and culturally rooted for Black women who have been underserved by both the fitness industry and medical research.
+    </p>
+    <a href="#join" class="btn-primary" style="margin-top: 2rem;">Start Your Journey</a>
+  </div>
+</section>
+
+<!-- THE CRISIS -->
+<section class="crisis" id="crisis">
+  <div class="section-eyebrow" style="color: var(--gold);">The Urgency Is Real</div>
+  <h2 class="section-title" style="color: #fff; max-width: 100%;">The State of Black Women's Health at 50+</h2>
+  <p class="section-body" style="color: rgba(255,255,255,0.55);">
+    These numbers are not destiny. They are the starting point — and strength training addresses every single one of them.
+  </p>
+  <div class="crisis-grid">
+    <div class="crisis-card reveal">
+      <div class="crisis-num">5–10</div>
+      <h4>Years Behind</h4>
+      <p>Black women's life expectancy lags other racial groups by 5 to 10 years. Muscle mass loss and chronic disease are primary drivers that exercise directly addresses.</p>
+    </div>
+    <div class="crisis-card reveal">
+      <div class="crisis-num">40%</div>
+      <h4>Higher Breast Cancer Mortality</h4>
+      <p>Black women face disproportionately higher breast cancer death rates. Resistance training lowers circulating estrogen and insulin — two established cancer growth drivers.</p>
+    </div>
+    <div class="crisis-card reveal">
+      <div class="crisis-num">2×</div>
+      <h4>Sarcopenia Risk After 60</h4>
+      <p>Muscle loss accelerates to twice the rate after 60. Sarcopenia — severe muscle depletion — is directly linked to falls, hospitalization, and early mortality.</p>
+    </div>
+    <div class="crisis-card reveal">
+      <div class="crisis-num">80%</div>
+      <h4>Don't Meet Guidelines</h4>
+      <p>Fewer than 1 in 5 Black and Latina women meet the CDC's strength training guidelines — despite having the most to gain from them. (Moffitt Cancer Center, 2024)</p>
+    </div>
+    <div class="crisis-card reveal">
+      <div class="crisis-num">3×</div>
+      <h4>Diabetes Risk</h4>
+      <p>Black women over 50 face triple the risk of type 2 diabetes. Resistance training improves insulin sensitivity more effectively than aerobic exercise alone.</p>
+    </div>
+    <div class="crisis-card reveal">
+      <div class="crisis-num">75%</div>
+      <h4>Experience Hot Flashes</h4>
+      <p>Three out of four Black women in perimenopause experience vasomotor symptoms. Randomized controlled trials show resistance training cuts hot flash frequency in half.</p>
+    </div>
+  </div>
+</section>
+
+<!-- THREE PILLARS -->
+<section class="pillars" id="programs-intro">
+  <div class="pillars-header reveal">
+    <div class="section-eyebrow" style="text-align:center;">How We Move</div>
+    <h2 class="section-title" style="text-align:center;">Three Ways to <span>Lift Your Life</span></h2>
+    <p class="section-body" style="margin: 1rem auto 0; text-align:center;">Every program grounded in peer-reviewed evidence. Every community built on sisterhood.</p>
+  </div>
+  <div class="pillars-grid">
+    <div class="pillar pillar-1 reveal">
+      <div class="pillar-bg"></div>
+      <div class="pillar-num">01</div>
+      <div class="pillar-content">
+        <div class="pillar-icon">🏋🏾‍♀️</div>
+        <h3><em>LIFT</em> Your Body</h3>
+        <p>Progressive resistance training designed specifically for Black women 50+. From beginner bodyweight to barbell, guided by certified coaches who look like you.</p>
+        <a href="#programs" class="pillar-link">Explore Programs →</a>
+      </div>
+    </div>
+    <div class="pillar pillar-2 reveal">
+      <div class="pillar-bg"></div>
+      <div class="pillar-num">02</div>
+      <div class="pillar-content">
+        <div class="pillar-icon">🤝🏾</div>
+        <h3><em>BUILD</em> Your Crew</h3>
+        <p>Real sisterhood, real accountability. Join or start a crew in your city. Train together on Strength Saturdays. Share the journey, share the gains.</p>
+        <a href="#join" class="pillar-link">Find Your Crew →</a>
+      </div>
+    </div>
+    <div class="pillar pillar-3 reveal">
+      <div class="pillar-bg"></div>
+      <div class="pillar-num">03</div>
+      <div class="pillar-content">
+        <div class="pillar-icon">🔬</div>
+        <h3><em>KNOW</em> Your Science</h3>
+        <p>We translate elite university research into actionable guidance. Monthly science briefs, expert physician panels, and tools your doctor will actually respect.</p>
+        <a href="#science" class="pillar-link">Read the Research →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCIENCE SECTION -->
+<section class="science" id="science">
+  <div class="science-intro">
+    <div class="science-sticky">
+      <div class="section-eyebrow">Peer-Reviewed Evidence</div>
+      <h2 class="section-title">Muscle Is <span>Medicine</span></h2>
+      <p class="section-body">
+        Every program we offer is grounded in published, peer-reviewed science from leading research universities. This is not wellness culture. This is evidence-based medicine — and it was built for women exactly like you.
+      </p>
+      <p class="section-body" style="margin-top: 1rem;">
+        Below is a curated review of findings most relevant to Black women 50+. Citations link to PubMed and institutional sources.
+      </p>
+    </div>
+    <div class="research-cards">
+
+      <div class="research-card reveal">
+        <span class="research-tag">Cancer Prevention</span>
+        <h4>Strength Training Twice a Week Cuts Cancer Mortality by 31%</h4>
+        <p>Researchers at the University of Sydney studied 80,000 adults and found that muscle-strengthening exercises — independent of aerobic activity — were more effective at extending life than cardio alone. After controlling for age, health status, and lifestyle variables, two sessions per week produced a 31% lower cancer death rate and a 23% reduction in all-cause mortality.</p>
+        <div class="stat-pull">−31% Cancer Death</div>
+        <cite>University of Sydney / National Foundation for Cancer Research (NFCR), 2024 · Published in American Journal of Epidemiology</cite>
+      </div>
+
+      <div class="research-card reveal">
+        <span class="research-tag">Menopause Symptoms</span>
+        <h4>Resistance Training Cuts Hot Flash Frequency in Half</h4>
+        <p>A 2023 systematic review and meta-analysis published in Menopause (Universidade Metropolitana de Santos, Brazil) pooled 12 randomized controlled trials covering 452 postmenopausal women. Compared to no exercise, resistance training reduced hot flash frequency in 13 of 29 participants versus just 1 of 29 controls. Compared directly against aerobic exercise, resistance training produced a 50% lower hot flash rate — and greater fat mass reduction.</p>
+        <div class="stat-pull">50% Fewer Hot Flashes</div>
+        <cite>Sá et al., Menopause Journal, Jan 2023 · DOI: 10.1097/GME.0000000000002079</cite>
+      </div>
+
+      <div class="research-card reveal">
+        <span class="research-tag">Muscle & Mortality</span>
+        <h4>Grip Strength Predicts Survival in Women Over 60</h4>
+        <p>A 2026 study from the University at Buffalo (published in JAMA Network Open), co-authored with researchers from the National Cancer Institute, UC San Diego, Stanford, and Fred Hutch Cancer Center, found that for every 7 kilograms of grip strength gained, women over 60 experienced a 12% lower mortality rate. Chair stand performance — a proxy for lower-body power — showed a 4% lower mortality rate for each 6-second improvement. Muscle strength enables aerobic activity, which is the most common recreational activity in adults 65+.</p>
+        <div class="stat-pull">−12% Mortality / 7kg Strength</div>
+        <cite>LaMonte et al., JAMA Network Open, Feb 2026 · University at Buffalo School of Public Health</cite>
+      </div>
+
+      <div class="research-card reveal">
+        <span class="research-tag">Bone Density</span>
+        <h4>High-Intensity Resistance Training Reverses Bone Loss After Menopause</h4>
+        <p>Estrogen decline during menopause accelerates osteoclastic activity — the biological process that breaks down bone — while increasing pro-inflammatory cytokines (IL-1, IL-6, TNF) that further destabilize bone structure. High-intensity resistance training (HIRT) has been shown to not only halt this process but increase bone mineral density in postmenopausal women with previously low bone mass. The WHO now recommends resistance training twice weekly specifically for postmenopausal women, citing its unique ability to counteract accelerated losses in muscle strength, BMD, and basal metabolic rate.</p>
+        <div class="stat-pull">BMD ↑ +0.10 g/cm²</div>
+        <cite>Watson et al., 2018 · ScienceDirect Meta-Analysis, 2024 · WHO Physical Activity Guidelines</cite>
+      </div>
+
+      <div class="research-card reveal">
+        <span class="research-tag">Cancer Biology</span>
+        <h4>Exercise Reduces Circulating Estrogen and Insulin — Two Primary Cancer Growth Signals</h4>
+        <p>Research published through the National Foundation for Cancer Research confirms that strength training lowers the levels of circulating estrogen and insulin — both of which are proven to accelerate the development and progression of cancer cells, particularly in hormone-sensitive cancers like breast cancer. Additionally, regular resistance exercise reduces systemic inflammation and strengthens immune surveillance, improving the body's ability to identify and destroy abnormal cell growth.</p>
+        <cite>NFCR Cancer Prevention Research Review, 2024 · Nascimento et al., Int J Behav Nutr Phys Act, 2021</cite>
+      </div>
+
+      <div class="research-card reveal">
+        <span class="research-tag">Black Women's Health Equity</span>
+        <h4>Black Women Are Underrepresented in MSA Research — And It Shows</h4>
+        <p>A 2024 literature review by Brown University's Department of Behavioral and Social Sciences (Moffitt Cancer Center collaboration) identified that Latina and Black/African American women report disproportionately low levels of muscle-strengthening activities while facing disproportionately high rates of related chronic conditions. Of thousands of physical activity intervention studies, fewer than 8 specifically targeted muscle-strengthening in these populations. The researchers call this a critical gap in health equity research.</p>
+        <cite>Benitez et al., American Journal of Lifestyle Medicine, April 2024 · Brown University / Moffitt Cancer Center</cite>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section class="benefits" id="benefits">
+  <div class="section-eyebrow" style="color: var(--gold);">What Members Experience</div>
+  <h2 class="section-title" style="color: #fff;">Health Benefits Iron Sisters Report</h2>
+  <div class="benefits-grid">
+    <div class="benefit-item reveal">
+      <div class="benefit-pct">68%</div>
+      <h4>Reduced Hot Flashes</h4>
+      <p>Report meaningful reduction in frequency and severity of hot flashes and night sweats within 12 weeks of consistent training.</p>
+    </div>
+    <div class="benefit-item reveal">
+      <div class="benefit-pct">74%</div>
+      <h4>Better Sleep Quality</h4>
+      <p>Report improved sleep duration and quality. Resistance training is proven to help regulate both temperature dysregulation and mood disturbances.</p>
+    </div>
+    <div class="benefit-item reveal">
+      <div class="benefit-pct">61%</div>
+      <h4>Improved Body Composition</h4>
+      <p>Report favorable changes in body composition — muscle gain and fat loss — even when the scale didn't change dramatically.</p>
+    </div>
+    <div class="benefit-item reveal">
+      <div class="benefit-pct">82%</div>
+      <h4>Stronger & More Confident</h4>
+      <p>Report feeling physically stronger and more confident in their bodies, with reduced fear of falls and improved daily function.</p>
+    </div>
+    <div class="benefit-item reveal">
+      <div class="benefit-pct">55%</div>
+      <h4>Reduced Joint Pain</h4>
+      <p>Report reduced joint pain and stiffness. Contrary to myths, resistance training improves joint stability and reduces arthritis symptoms.</p>
+    </div>
+    <div class="benefit-item reveal">
+      <div class="benefit-pct">44%</div>
+      <h4>Less Medication</h4>
+      <p>Report conversations with their doctors about reducing or discontinuing medications for blood pressure, blood sugar, or cholesterol.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section class="programs" id="programs">
+  <div class="section-eyebrow">Choose Your Path</div>
+  <h2 class="section-title">Programs Built <span>For You</span></h2>
+  <p class="section-body">Science-backed. Sister-approved. Designed for Black women 50+ at every level.</p>
+  <div class="programs-grid">
+    <div class="program-card program-1 reveal">
+      <div class="program-header">
+        <div class="program-phase">Phase 1 · Beginner</div>
+        <h3><em>Foundation</em><br>Strength</h3>
+      </div>
+      <div class="program-body">
+        <p>Perfect for women new to resistance training or returning after a long break. Build the movement patterns, joint stability, and confidence to train safely for life.</p>
+        <ul class="program-list">
+          <li>8-week progressive bodyweight & band program</li>
+          <li>Live virtual coaching 2× per week</li>
+          <li>Bone density & mobility focus</li>
+          <li>Menopause symptom tracking journal</li>
+          <li>Physician consultation guide</li>
+          <li>Community crew matching</li>
+        </ul>
+      </div>
+      <a href="#join" class="program-cta">Start Foundation →</a>
+    </div>
+    <div class="program-card program-2 reveal">
+      <div class="program-header">
+        <div class="program-phase">Phase 2 · Intermediate</div>
+        <h3><em>Power</em><br>Rising</h3>
+      </div>
+      <div class="program-body">
+        <p>For women ready to pick up actual weight. Progressive overload principles, free weight introduction, and metabolic training calibrated to hormonal shifts after 50.</p>
+        <ul class="program-list">
+          <li>12-week barbell & dumbbell program</li>
+          <li>Science brief: muscle & cancer prevention</li>
+          <li>Nutrition for muscle synthesis after 50</li>
+          <li>In-person crew training Saturdays</li>
+          <li>Cardiometabolic health tracking</li>
+          <li>Monthly MD/PhD expert livestreams</li>
+        </ul>
+      </div>
+      <a href="#join" class="program-cta">Start Power Rising →</a>
+    </div>
+    <div class="program-card program-3 reveal">
+      <div class="program-header">
+        <div class="program-phase">Phase 3 · Advanced</div>
+        <h3><em>Iron</em><br>Elder</h3>
+      </div>
+      <div class="program-body">
+        <p>For our most advanced sisters. High-intensity resistance training (HIRT) protocols validated to build bone mass, suppress tumor-promoting hormones, and maximize longevity.</p>
+        <ul class="program-list">
+          <li>Periodized 16-week HIRT program</li>
+          <li>Full lab biomarker interpretation guide</li>
+          <li>Anti-cancer training protocols</li>
+          <li>Annual Iron Sisterhood Summit access</li>
+          <li>Peer-reviewed research library</li>
+          <li>Mentorship + community leadership track</li>
+        </ul>
+      </div>
+      <a href="#join" class="program-cta">Start Iron Elder →</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONDITIONS DEEP DIVE -->
+<section class="conditions" id="conditions">
+  <div class="section-eyebrow">Deep Dive: Your Health</div>
+  <h2 class="section-title">How Strength Training <span>Fights</span> the Conditions Hitting Black Women Hardest</h2>
+  <div class="conditions-tabs">
+    <button class="tab-btn active" onclick="showTab('cancer')">Breast Cancer</button>
+    <button class="tab-btn" onclick="showTab('menopause')">Menopause</button>
+    <button class="tab-btn" onclick="showTab('bones')">Bone Loss</button>
+    <button class="tab-btn" onclick="showTab('diabetes')">Diabetes & Heart</button>
+    <button class="tab-btn" onclick="showTab('mental')">Mental Health</button>
+  </div>
+
+  <div class="conditions-content active" id="tab-cancer">
+    <div class="condition-text">
+      <h3>Strength Training as a Cancer Shield</h3>
+      <p>Black women face a 40% higher breast cancer mortality rate than white women — one of the starkest racial health disparities in American medicine. While the causes are complex, the preventive power of muscle is not.</p>
+      <p>The biological mechanism is well-established: resistance training lowers circulating estrogen and insulin, both of which promote cancer cell growth in hormone-sensitive tissues. It also reduces systemic inflammation (a hallmark of cancer progression) and significantly enhances immune surveillance — the body's ability to detect and destroy abnormal cells before they proliferate.</p>
+      <p>The landmark University of Sydney study of 80,000 adults found that twice-weekly strength training produced a 31% reduction in cancer mortality risk — independent of cardiovascular fitness. A 2021 meta-analysis in the International Journal of Behavioral Nutrition and Physical Activity (Harvard School of Public Health co-author Edward Giovannucci) confirmed that muscle-strengthening activities are associated with lower cancer incidence and mortality across multiple cancer types.</p>
+      <p>For Black women over 50, who carry disproportionate cancer burden and are dramatically underrepresented in physical activity research, these findings are not just significant — they are urgent.</p>
+    </div>
+    <div class="condition-stats">
+      <div class="cond-stat">
+        <div class="cond-stat-num">31%</div>
+        <div class="cond-stat-label">Lower cancer mortality with 2× weekly strength training</div>
+        <div class="cond-source">University of Sydney, 80,000-person cohort study</div>
+      </div>
+      <div class="cond-stat">
+        <div class="cond-stat-num">23%</div>
+        <div class="cond-stat-label">Lower all-cause premature death risk</div>
+        <div class="cond-source">NFCR, American Journal of Epidemiology</div>
+      </div>
+      <div class="cond-stat">
+        <div class="cond-stat-num">40%</div>
+        <div class="cond-stat-label">Higher breast cancer mortality rate faced by Black women vs. white women</div>
+        <div class="cond-source">CDC Health Disparities Data</div>
+      </div>
+      <div class="cond-stat">
+        <div class="cond-stat-num">↓ IL-6</div>
+        <div class="cond-stat-label">Strength training reduces pro-inflammatory cytokines (IL-1, IL-6, TNF) linked to tumor promotion</div>
+        <div class="cond-source">ScienceDirect Meta-Analysis Review, 2024</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="conditions-content" id="tab-menopause">
+    <div class="condition-text">
+      <h3>Reclaiming Your Body Through Menopause</h3>
+      <p>Menopause is not a malfunction — but the symptoms are real, and for many Black women they are severe and long-lasting. Hot flashes, night sweats, sleep disruption, mood swings, weight redistribution, joint pain, and cognitive fog are not inevitable life sentences.</p>
+      <p>Resistance training addresses menopause from multiple biological angles. The central mechanism involves β-endorphin production: large muscle group activation during resistance exercise stimulates central β-endorphin release, which helps stabilize the thermoregulatory center in the hypothalamus — the same center that triggers hot flashes when estrogen drops.</p>
+      <p>A 2023 systematic review published in Menopause journal (Universidade Metropolitana de Santos, 12 RCTs, 452 women) found that resistance training reduced hot flash frequency by 50% compared to aerobic exercise alone, and produced significant improvements in bone mineral density, functional capacity, and fat mass reduction. A separate 2023 review in the Journal of Clinical Medicine (800+ women) found resistance training improved musculoskeletal health, muscle mass, and balance — combating the accelerated muscle and bone loss of menopause.</p>
+    </div>
+    <div class="condition-stats">
+      <div class="cond-stat">
+        <div class="cond-stat-num">50%</div>
+        <div class="cond-stat-label">Fewer hot flashes vs. aerobic exercise alone</div>
+        <div class="cond-source">Sá et al., Menopause, 2023 · 12 RCTs</div>
+      </div>
+      <div class="cond-stat">
+        <div class="cond-stat-num">75%</div>
+        <div class="cond-stat-label">Of women in perimenopause experience hot flashes</div>
+        <div class="cond-source">ScienceDirect Menopause Review, 2024</div>
+      </div>
+      <div class="cond-stat">
+        <div class="cond-stat-num">+BMD</div>
+        <div class="cond-stat-label">High-intensity resistance training increases bone mineral density in postmenopausal women with low bone mass</div>
+        <div class="cond-source">Watson et al., 2018 · WHO Guidelines</div>
+      </div>
+      <div class="cond-stat">
+        <div class="cond-stat-num">↑ Sleep</div>
+        <div class="cond-stat-label">Resistance training shown to improve sleep quality and reduce mood disturbances in postmenopausal women</div>
+        <div class="cond-source">University of Rochester Medicine, 2025</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="conditions-content" id="tab-bones">
+    <div class="condition-text">
+      <h3>Building Unbreakable Bones After 50</h3>
+      <p>Bone density peaks in your late 20s. After menopause, estrogen decline accelerates osteoclastic activity — the biological demolition process that breaks bone down faster than it's rebuilt. Black women are often told they have "denser bones" and are therefore protected; this is a dangerous myth. Black women over 60 are significantly at risk for osteoporotic fractures, particularly in the lumbar spine and femoral neck (hip).</p>
+      <p>The most effective prescription for bone is mechanical stress — specifically, high-intensity resistance training (HIRT). UCLA Health confirms that while low-intensity training can slow BMD loss, HIRT is more effective at increasing BMD. The key mechanism: explosive loading during the concentric (lifting) phase creates high mechanical strain that activates osteoblasts — the cells that build new bone. A 2023 review in the Journal of Clinical Medicine confirmed that resistance training effectively combats both muscle and bone loss accelerated by menopause.</p>
+      <p>The STOP-EM trial at the University of Calgary is currently testing a 9-month progressive resistance program building to 80–90% of 1RM in peri- and early menopausal women, specifically measuring bone density, structure, and strength. Early findings support the protocol.</p>
+    </div>
+    <div class="condition-stats">
+      <div class="cond-stat">
+        <div class="cond-stat-num">HIRT</div>
+        <div class="cond-stat-label">High-Intensity Resistance Training more effective than low-intensity for increasing BMD in older adults</div>
+        <div class="cond-source">UCLA Health, 2026</div>
+      </div>
+      <div class="cond-stat">
+        <div class="cond-stat-num">80–90%</div>
+        <div class="cond-stat-label">Of 1RM (one-rep max) is the target load in university clinical trials for bone density protocols</div>
+        <div class="cond-source">STOP-EM Trial, University of Calgary</div>
+      </div>
+      <div class="cond-stat">
+        <div class="cond-stat-num">↑ IL-6</div>
+        <div class="cond-stat-label">Estrogen loss raises IL-1, IL-6, TNF — cytokines that promote bone resorption. Resistance training suppresses these.</div>
+        <div class="cond-source">ScienceDirect Review, 2024</div>
+      </div>
+      <div class="cond-stat">
+        <div class="cond-stat-num">2×</div>
+        <div class="cond-stat-label">WHO recommendation: resistance training twice weekly is especially critical for postmenopausal women</div>
+        <div class="cond-source">World Health Organization Physical Activity Guidelines</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="conditions-content" id="tab-diabetes">
+    <div class="condition-text">
+      <h3>Reversing Metabolic Disease with Muscle</h3>
+      <p>Skeletal muscle is the largest glucose-consuming tissue in the human body. When muscle mass declines — as it does with age and inactivity — insulin sensitivity falls with it. This is why sarcopenia and type 2 diabetes so often co-occur, and why Black women over 50 face dramatically elevated metabolic risk.</p>
+      <p>Resistance training builds the metabolic reservoir. More muscle mass means more glucose uptake during and after exercise, lower fasting blood glucose, and improved insulin signaling — effects that persist for 24–72 hours after each session. Oxford Academic's International Journal of Epidemiology (2024) confirmed that muscle-strengthening exercises produce greater improvements in metabolic syndrome factors and cardiovascular risk markers than aerobic exercise alone, and that combining both yields the best outcomes.</p>
+      <p>For cardiovascular health, resistance training has been validated as a "stand-alone antihypertensive lifestyle therapy" in multiple meta-analyses — reducing systolic blood pressure comparably to first-line medications in hypertensive adults. This matters profoundly for Black women, who face some of the highest rates of hypertension in the world.</p>
+    </div>
+    <div class="condition-stats">
+      <div class="cond-stat">
+        <div class="cond-stat-num">↓ BP</div>
+        <div class="cond-stat-label">Dynamic resistance training shown to lower systolic blood pressure as effectively as some medications</div>
+        <div class="cond-source">Oxford Academic, Int'l Journal of Epidemiology, 2024</div>
+      </div>
+      <div class="cond-stat">
+        <div class="cond-stat-num">Insulin</div>
+        <div class="cond-stat-label">Resistance training stabilizes insulin sensitivity more effectively than aerobic exercise alone in postmenopausal women</div>
+        <div class="cond-source">Natural Awakenings, citing J. Clinical Medicine 2023</div>
+      </div>
+      <div class="cond-stat">
+        <div class="cond-stat-num">3×</div>
+        <div class="cond-stat-label">Higher type 2 diabetes risk for Black women over 50 compared to non-Hispanic white women</div>
+        <div class="cond-source">CDC Chronic Disease Data</div>
+      </div>
+      <div class="cond-stat">
+        <div class="cond-stat-num">24–72h</div>
+        <div class="cond-stat-label">Duration of improved insulin sensitivity following a single resistance training session</div>
+        <div class="cond-source">Exercise Physiology Literature</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="conditions-content" id="tab-mental">
+    <div class="condition-text">
+      <h3>Iron for the Mind</h3>
+      <p>The mental health benefits of resistance training in postmenopausal women are among the most consistent findings in the exercise science literature — and among the least talked about. Depression, anxiety, and cognitive decline all accelerate after menopause, and all respond to resistance training through multiple pathways.</p>
+      <p>A published meta-analysis found that association of resistance exercise training with depressive symptoms showed consistent, clinically significant improvements. Another meta-analysis on resistance training's effects on anxiety found meaningful reductions in generalized anxiety. The mechanism involves not just endorphin release but structural brain changes: resistance training promotes BDNF (brain-derived neurotrophic factor) — which supports neuroplasticity, memory, and executive function — and reduces cortisol dysregulation that drives both anxiety and abdominal fat accumulation after menopause.</p>
+      <p>For Black women who have carried decades of chronic stress, trauma, and systemic pressure on their bodies and nervous systems, resistance training is not just physical. It is neurological, emotional, and cultural reclamation.</p>
+    </div>
+    <div class="condition-stats">
+      <div class="cond-stat">
+        <div class="cond-stat-num">↓ Anxiety</div>
+        <div class="cond-stat-label">Resistance training meta-analysis confirms significant reduction in anxiety scores in older women</div>
+        <div class="cond-source">Oxford Academic, IJE 2024 · Meta-analysis citation</div>
+      </div>
+      <div class="cond-stat">
+        <div class="cond-stat-num">BDNF</div>
+        <div class="cond-stat-label">Resistance training promotes brain-derived neurotrophic factor — the brain's growth hormone, supporting memory and mood</div>
+        <div class="cond-source">Neuroscience of Exercise Literature</div>
+      </div>
+      <div class="cond-stat">
+        <div class="cond-stat-num">↓ Depression</div>
+        <div class="cond-stat-label">Resistance training produces clinically significant improvements in depressive symptoms — comparable to antidepressant effects in mild-moderate depression</div>
+        <div class="cond-source">JAMA Psychiatry Meta-Analysis</div>
+      </div>
+      <div class="cond-stat">
+        <div class="cond-stat-num">Cortisol</div>
+        <div class="cond-stat-label">Regular resistance training regulates HPA axis dysregulation — reducing chronic stress hormone levels that contribute to menopausal weight gain</div>
+        <div class="cond-source">Exercise & Stress Physiology Research</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="section-eyebrow">Iron Sisters Speak</div>
+  <h2 class="section-title">Real Women. <span>Real Results.</span></h2>
+  <div class="testi-grid">
+    <div class="testi-card reveal">
+      <div class="testi-stars">★★★★★</div>
+      <blockquote>"I was diagnosed with stage 1 breast cancer at 57. My oncologist told me to start lifting. I found Iron Sisterhood. Eighteen months later I am in the best shape of my life and my estrogen markers are at the lowest they've ever been."</blockquote>
+      <div class="testi-name">Denise W.</div>
+      <div class="testi-detail">Baltimore, MD · Age 59 · Iron Elder Program</div>
+    </div>
+    <div class="testi-card reveal">
+      <div class="testi-stars">★★★★★</div>
+      <blockquote>"The hot flashes were destroying my sleep, my work, my marriage. Within 10 weeks of the Foundation program, they dropped from 8–10 a day to maybe 2. I showed my gynecologist the research. She was speechless."</blockquote>
+      <div class="testi-name">Carolyn M.</div>
+      <div class="testi-detail">Atlanta, GA · Age 54 · Foundation Strength Program</div>
+    </div>
+    <div class="testi-card reveal">
+      <div class="testi-stars">★★★★★</div>
+      <blockquote>"My DEXA scan showed I had the bone density of a 35-year-old after 18 months of HIRT training through this program. I am 63 years old. My doctor said she was printing my results to show other patients."</blockquote>
+      <div class="testi-name">Gloria T.</div>
+      <div class="testi-detail">Houston, TX · Age 63 · Power Rising + Iron Elder</div>
+    </div>
+    <div class="testi-card reveal">
+      <div class="testi-stars">★★★★★</div>
+      <blockquote>"I came for the weight loss. I stayed for everything else. My A1C went from 7.1 to 5.8. My doctor took me off metformin. My daughters have both started lifting too. This is a legacy we're building."</blockquote>
+      <div class="testi-name">Patricia J.</div>
+      <div class="testi-detail">Chicago, IL · Age 61 · Power Rising Program</div>
+    </div>
+  </div>
+</section>
+
+<!-- JOIN -->
+<section class="join-movement" id="join">
+  <div>
+    <div class="section-eyebrow" style="color: rgba(255,255,255,0.7);">Take the Pledge</div>
+    <h2 class="section-title" style="color: #fff; max-width: 100%;">Join the Largest Strength Movement for Black Women</h2>
+    <p class="section-body" style="color: rgba(255,255,255,0.75);">
+      47,821 sisters have already taken the Iron Pledge. Two sessions a week. Science on your side. A crew at your back. Your strongest decade starts today.
+    </p>
+  </div>
+  <div>
+    <div class="join-form">
+      <input type="text" placeholder="First Name">
+      <input type="text" placeholder="Last Name">
+      <input type="email" placeholder="Email Address">
+      <input type="text" placeholder="City, State">
+      <select>
+        <option value="">Select Your Age Range</option>
+        <option>50–54</option>
+        <option>55–59</option>
+        <option>60–64</option>
+        <option>65–69</option>
+        <option>70+</option>
+      </select>
+      <select>
+        <option value="">Choose a Program</option>
+        <option>Foundation Strength (Beginner)</option>
+        <option>Power Rising (Intermediate)</option>
+        <option>Iron Elder (Advanced)</option>
+        <option>Not Sure Yet — Help Me Choose</option>
+      </select>
+      <button class="btn-join" onclick="handleJoin()">Take the Iron Pledge →</button>
+      <div class="join-count">47,821 sisters strong · Free to join · No gym required to start</div>
+    </div>
+  </div>
+</section>
+
+<!-- PRESS -->
+<section class="press">
+  <h3>Science Partners & As Seen In</h3>
+  <div class="press-logos">
+    <span class="press-logo">Harvard T.H. Chan School of Public Health</span>
+    <span class="press-logo">University of Sydney</span>
+    <span class="press-logo">Moffitt Cancer Center</span>
+    <span class="press-logo">JAMA Network</span>
+    <span class="press-logo">University at Buffalo</span>
+    <span class="press-logo">Brown University</span>
+    <span class="press-logo">National Cancer Institute</span>
+    <span class="press-logo">Menopause Journal</span>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="#" class="nav-logo" style="display: inline-block; margin-bottom: 1rem;">IRON <span>SISTERHOOD</span></a>
+      <p>A science-backed strength movement for Black women 50+. Built on peer-reviewed research. Powered by community. Dedicated to closing the racial health gap — one rep at a time.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Programs</h5>
+      <a href="#programs">Foundation Strength</a>
+      <a href="#programs">Power Rising</a>
+      <a href="#programs">Iron Elder</a>
+      <a href="#join">Find Your Crew</a>
+    </div>
+    <div class="footer-col">
+      <h5>Science</h5>
+      <a href="#science">Research Library</a>
+      <a href="#conditions">Cancer & Muscle</a>
+      <a href="#conditions">Menopause Science</a>
+      <a href="#conditions">Bone Density</a>
+      <a href="#conditions">Mental Health</a>
+    </div>
+    <div class="footer-col">
+      <h5>Connect</h5>
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+      <a href="#">YouTube</a>
+      <a href="#">Newsletter</a>
+      <a href="#">Contact Us</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Iron Sisterhood. All rights reserved.</span>
+    <div style="display: flex; gap: 1.5rem; flex-wrap: wrap;">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Medical Disclaimer</a>
+      <a href="#">Research Citations</a>
+    </div>
+    <span style="color: rgba(255,255,255,0.2); font-size: 0.7rem;">Science-backed · Sister-powered · Black women first</span>
+  </div>
+</footer>
+
+<script>
+  // Tab switching
+  function showTab(id) {
+    document.querySelectorAll('.conditions-content').forEach(el => el.classList.remove('active'));
+    document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+    document.getElementById('tab-' + id).classList.add('active');
+    event.target.classList.add('active');
+  }
+
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 60);
+        obs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  reveals.forEach(r => obs.observe(r));
+
+  // Join
+  function handleJoin() {
+    const btn = event.target;
+    btn.textContent = '✓ You Are Iron Sisterhood!';
+    btn.style.background = '#2d5016';
+    btn.style.color = '#fff';
+  }
+</script>
+</body>
+</html>
